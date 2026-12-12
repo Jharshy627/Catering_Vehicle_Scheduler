@@ -1,0 +1,94 @@
+<?xml version="1.0" ?>
+<!-- Qt Designer layout drafted with assistance from ChatGPT. -->
+<ui version="4.0">
+ 
+ 
+ <class>ProjectWindow</class>
+ 
+ 
+ <widget class="QWidget" name="ProjectWindow">
+  
+  
+  <property name="windowTitle">
+   <string>Catering Vehicle Scheduler</string>
+  </property>
+  
+  
+  <layout class="QVBoxLayout" name="projectLayout">
+   <item>
+    <widget class="QCalendarWidget" name="calendar"/>
+   </item>
+   <item>
+    <layout class="QHBoxLayout">
+     <item>
+      <widget class="QLabel" name="vehicleLabel">
+       <property name="text">
+        <string>Vehicle</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QComboBox" name="vehicleBox"/>
+     </item>
+     <item>
+      <widget class="QLabel" name="deliveryLabel">
+       <property name="text">
+        <string>Delivery name</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLineEdit" name="deliveryName"/>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout">
+     <item>
+      <widget class="QLabel" name="departureLabel">
+       <property name="text">
+        <string>Departure</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QTimeEdit" name="departureTime"/>
+     </item>
+     <item>
+      <widget class="QLabel" name="returnLabel">
+       <property name="text">
+        <string>Return</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QTimeEdit" name="returnTime"/>
+     </item>
+     <item>
+      <widget class="QPushButton" name="reserveButton">
+       <property name="text">
+        <string>Reserve</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QTableView" name="reservationTable"/>
+   </item>
+   <item>
+    <widget class="QLabel" name="statusLabel"/>
+   </item>
+  </layout>
+  
+ 
+ </widget>
+ 
+ 
+ <resources/>
+ 
+ 
+ <connections/>
+ 
+
+</ui>
